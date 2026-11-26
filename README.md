@@ -1,10 +1,23 @@
 # fynixor-baileys
 
+<p align="center">
+  <img src="./docs/assets/fynixor-baileys-banner.svg" alt="Banner fynixor-baileys: Baileys fork dengan dukungan audio sticker" width="860">
+</p>
+
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea043?style=for-the-badge" alt="Lisensi MIT"></a>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/node-%3E%3D20-339933?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="Node.js 20 ke atas"></a>
+  <a href="https://github.com/FynixorStudio/fynixor-baileys/stargazers"><img src="https://img.shields.io/github/stars/FynixorStudio/fynixor-baileys?style=for-the-badge&amp;logo=github" alt="GitHub stars"></a>
+  <a href="https://github.com/FynixorStudio/fynixor-baileys/commits/main"><img src="https://img.shields.io/github/last-commit/FynixorStudio/fynixor-baileys?style=for-the-badge" alt="Commit terakhir"></a>
+</p>
+
 Distribusi Baileys untuk Node.js (ESM) yang dipakai untuk membangun bot WhatsApp multi-device, dengan dukungan audio sticker lewat `sendStAudioMessage`.
 
 Ini fork yang dipelihara dengan bridge kripto dan app-state lokal (`fynixor-bridge`), jadi tidak bergantung pada modul wasm terpisah. Paket ini **belum dirilis di npm registry**; pasang langsung dari GitHub.
 
 ## Fitur
+
+<img src="./docs/assets/fynixor-baileys-logo.svg" alt="Logo fynixor-baileys" width="72" align="right">
 
 - API socket Baileys yang sudah dikenal: `makeWASocket`, `useMultiFileAuthState`, `DisconnectReason`, dan lain-lain.
 - `sendStAudioMessage(jid, content)` untuk mengirim sticker beranimasi bersuara.
@@ -91,6 +104,12 @@ Yang terjadi di belakang layar:
 - `stickerOptions` dan `audioOptions` diteruskan ke prepare media.
 
 Kalau durasi atau frame rate perlu dibatasi (misalnya 5 detik @ 12 fps), lakukan pada file sumber sebelum memanggil `sendStAudioMessage`.
+
+## Gambaran alur
+
+<p align="center">
+  <img src="./docs/assets/audio-sticker-flow.svg" alt="Alur MP4 dan audio menjadi audio sticker lewat sendStAudioMessage" width="780">
+</p>
 
 ## Dokumentasi
 

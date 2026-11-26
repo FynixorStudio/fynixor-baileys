@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Logo Fynixor Baileys</title>
+  <desc id="logo-desc">Mark persegi bulat berwarna ungu dengan huruf F, outline sticker, dan gelombang audio.</desc>
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+    <linearGradient id="logo-accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#25d366"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#logo-bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="3"/>
+  <path d="M56 60h96a24 24 0 0 1 24 24v60a24 24 0 0 1-24 24h-38l-26 22v-22h-32a24 24 0 0 1-24-24V84a24 24 0 0 1 24-24z" fill="#ffffff" fill-opacity="0.06" stroke="url(#logo-accent)" stroke-width="4"/>
+  <path d="M92 88h58v16h-42v22h36v16h-36v34H92z" fill="#ffffff"/>
+  <g fill="none" stroke="url(#logo-accent)" stroke-width="8" stroke-linecap="round">
+    <path d="M182 106v36"/>
+    <path d="M200 94v60"/>
+  </g>
+</svg>
