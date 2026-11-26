@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export namespace Browsers {
     function ubuntu(browser: any): any[];
     function macOS(browser: any): any[];

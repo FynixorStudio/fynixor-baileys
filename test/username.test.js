@@ -22,8 +22,8 @@ test('usync-username-reverse-parse', () => {
         tag: 'iq',
         attrs: { type: 'result' },
         content: [{ tag: 'usync', attrs: {}, content: [{ tag: 'list', attrs: {}, content: [
-            { tag: 'user', attrs: { jid: '628123@s.whatsapp.net' }, content: [{ tag: 'username', attrs: {}, content: 'FYNIXOR' }] },
-            { tag: 'user', attrs: { jid: '628999@s.whatsapp.net' }, content: [{ tag: 'username', attrs: {}, content: 'FYNIXOR' }] }
+            { tag: 'user', attrs: { jid: '628123@s.whatsapp.net' }, content: [{ tag: 'username', attrs: {}, content: 'Fynixor' }] },
+            { tag: 'user', attrs: { jid: '628999@s.whatsapp.net' }, content: [{ tag: 'username', attrs: {}, content: 'Fynixor' }] }
         ] }] }]
     };
     const parsed = q.parseUSyncQueryResult(result);
@@ -31,31 +31,31 @@ test('usync-username-reverse-parse', () => {
         .filter(a => typeof a.username === 'string' && a.username.length > 0)
         .map(({ username, id }) => ({ jid: id, username }));
     assert.deepEqual(mapped, [
-        { jid: '628123@s.whatsapp.net', username: 'FYNIXOR' },
-        { jid: '628999@s.whatsapp.net', username: 'FYNIXOR' }
+        { jid: '628123@s.whatsapp.net', username: 'Fynixor' },
+        { jid: '628999@s.whatsapp.net', username: 'Fynixor' }
     ]);
 });
 
 test('usync-contact-username-nodes', () => {
     const q = new USyncQuery().withContactProtocol();
-    q.withUser(new USyncUser().withUsername('FYNIXOR').withUsernameKey('1234'));
-    q.withUser(new USyncUser().withUsername('FYNIXOR'));
+    q.withUser(new USyncUser().withUsername('Fynixor').withUsernameKey('1234'));
+    q.withUser(new USyncUser().withUsername('Fynixor'));
     const proto = q.protocols[0];
-    assert.deepEqual(proto.getUserElement(q.users[0]), { tag: 'contact', attrs: { username: 'FYNIXOR', pin: '1234' } });
-    assert.deepEqual(proto.getUserElement(q.users[1]), { tag: 'contact', attrs: { username: 'FYNIXOR' } });
+    assert.deepEqual(proto.getUserElement(q.users[0]), { tag: 'contact', attrs: { username: 'Fynixor', pin: '1234' } });
+    assert.deepEqual(proto.getUserElement(q.users[1]), { tag: 'contact', attrs: { username: 'Fynixor' } });
 });
 
 test('username-validation', () => {
-    assert.equal(validateUsername('FYNIXOR').isValid, true);
-    assert.equal(validateUsername('@FYNIXOR').isValid, true);
+    assert.equal(validateUsername('Fynixor').isValid, true);
+    assert.equal(validateUsername('@Fynixor').isValid, true);
     assert.equal(validateUsername('ab').isValid, false);
     assert.equal(validateUsername('1234').isValid, false);
-    assert.equal(validateUsername('.FYNIXOR').isValid, false);
-    assert.equal(validateUsername('www.FYNIXOR').isValid, false);
-    assert.equal(validateUsername('FYNIXOR.com').isValid, false);
+    assert.equal(validateUsername('.Fynixor').isValid, false);
+    assert.equal(validateUsername('www.Fynixor').isValid, false);
+    assert.equal(validateUsername('Fynixor.com').isValid, false);
     assert.equal(validateUsername('whatsapp1').isValid, false);
     assert.equal(isUsernamePin('1234'), true);
     assert.equal(isUsernamePin('12'), false);
-    assert.equal(displayUsername('FYNIXOR'), '@FYNIXOR');
-    assert.equal(stripUsernamePrefix('@FYNIXOR'), 'FYNIXOR');
+    assert.equal(displayUsername('Fynixor'), '@Fynixor');
+    assert.equal(stripUsernamePrefix('@Fynixor'), 'Fynixor');
 });

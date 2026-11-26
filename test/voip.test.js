@@ -566,7 +566,7 @@ test('voip-worker-boot', async () => {
      */
     const bootWorker = () => new Promise((resolve, reject) => {
         const worker = new Worker(new URL('../src/Voip/worker-bootstrap.js', import.meta.url), {
-            workerData: { storageDir: '/tmp/FYNIXOR-voip-test', resourcesPath: '/nonexistent' },
+            workerData: { storageDir: '/tmp/Fynixor-voip-test', resourcesPath: '/nonexistent' },
             stdout: true,
             stderr: true
         });
@@ -664,13 +664,13 @@ test('voice-recognition', async () => {
         }
     });
 
-    assert.equal(normalizeVoiceText('Hai, FYNIXOR-Baileys!'), 'hai FYNIXOR baileys');
-    assert.equal(matchVoiceWakePhrase('Hai FYNIXOR Baileys tolong buka menu', ['hai FYNIXOR-baileys'])?.phrase, 'hai FYNIXOR-baileys');
-    assert.equal(removeVoiceWakePhrase('Hai FYNIXOR Baileys tolong buka menu', 'hai FYNIXOR-baileys'), 'tolong buka menu');
+    assert.equal(normalizeVoiceText('Hai, Fynixor-Baileys!'), 'hai fynixor baileys');
+    assert.equal(matchVoiceWakePhrase('Hai Fynixor Baileys tolong buka menu', ['hai fynixor-baileys'])?.phrase, 'hai fynixor-baileys');
+    assert.equal(removeVoiceWakePhrase('Hai Fynixor Baileys tolong buka menu', 'hai fynixor-baileys'), 'tolong buka menu');
 
     const wake = makeHarness({
-        transcript: 'Hai FYNIXOR Baileys, tolong buka menu',
-        getWakePhrases: async ({ senderJid }) => senderJid === USER ? ['hai FYNIXOR-baileys'] : []
+        transcript: 'Hai Fynixor Baileys, tolong buka menu',
+        getWakePhrases: async ({ senderJid }) => senderJid === USER ? ['hai fynixor-baileys'] : []
     });
     await wake.dispatch(message());
     assert.equal(wake.emitted.filter(event => event.name === 'voice.transcription').length, 1);
@@ -691,16 +691,16 @@ test('voice-recognition', async () => {
     assert.equal(quoted.emitted.find(event => event.name === 'voice.command').data.activation, 'quoted');
     assert.equal(quoted.emitted.find(event => event.name === 'voice.command').data.commandText, 'tolong buka menu');
 
-    const ignored = makeHarness({ transcript: 'Besok kita pergi jam tujuh', wakePhrases: ['hai FYNIXOR'] });
+    const ignored = makeHarness({ transcript: 'Besok kita pergi jam tujuh', wakePhrases: ['hai Fynixor'] });
     await ignored.dispatch(message());
     assert.equal(ignored.emitted.filter(event => event.name === 'voice.transcription').length, 1);
     assert.equal(ignored.emitted.filter(event => event.name === 'voice.command').length, 0);
 
-    const notPtt = makeHarness({ transcript: 'Hai FYNIXOR buka menu', wakePhrases: ['hai FYNIXOR'] });
+    const notPtt = makeHarness({ transcript: 'Hai Fynixor buka menu', wakePhrases: ['hai Fynixor'] });
     await notPtt.dispatch(message({ ptt: false }));
     assert.equal(notPtt.emitted.length, 0);
 
-    const tooLong = makeHarness({ transcript: 'Hai FYNIXOR buka menu', wakePhrases: ['hai FYNIXOR'], maxDuration: 5 });
+    const tooLong = makeHarness({ transcript: 'Hai Fynixor buka menu', wakePhrases: ['hai Fynixor'], maxDuration: 5 });
     await tooLong.dispatch(message({ seconds: 8 }));
     assert.equal(tooLong.emitted.length, 0);
 });

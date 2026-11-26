@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import * as worker_threads_1 from 'node:worker_threads';
 import * as path from 'node:path';
 import * as os from 'node:os';
@@ -519,7 +519,7 @@ class Sha256HMacBuilder {
 }
 const WAWebVoipPersistentFS = {
     getVoipPersistentDirectoryPath: function () {
-        return typedWorkerData?.storageDir || path.join(os.tmpdir(), "FYNIXOR-voip");
+        return typedWorkerData?.storageDir || path.join(os.tmpdir(), "Fynixor-voip");
     },
     initPersistentFS: async function (_module) {
         return Promise.resolve();

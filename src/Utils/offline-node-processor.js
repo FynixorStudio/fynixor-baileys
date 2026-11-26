@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 
 export function makeOfflineNodeProcessor(nodeProcessorMap, deps, batchSize = 10) {
     const nodes = [];

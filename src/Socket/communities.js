@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { proto } from '../../WAProto/index.js';
 import { WAMessageStubType } from '../Types/index.js';
 import { generateMessageID, generateMessageIDV2, unixTimestampSeconds } from '../Utils/index.js';

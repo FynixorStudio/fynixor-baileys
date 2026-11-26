@@ -1,6 +1,6 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { Boom } from '@hapi/boom';
-import { expandAppStateKeys } from 'FYNIXOR-bridge';
+import { expandAppStateKeys } from 'fynixor-bridge';
 import { proto } from '../../WAProto/index.js';
 import { GroupHistoryToggleMode } from '../Types/GroupMetadata.js';
 import { LabelAssociationType } from '../Types/LabelAssociation.js';

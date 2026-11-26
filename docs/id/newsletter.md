@@ -8,7 +8,7 @@ Perbedaan itu penting: sebagian besar method moderasi dan analitik di bawah mene
 
 ```js
 const newsletter = await sock.newsletterCreate(
-  'FYNIXOR Updates',
+  'Fynixor Updates',
   'Channel update resmi'
 )
 
@@ -16,8 +16,8 @@ console.log(newsletter)
 ```
 
 ```js
-await sock.newsletterUpdateName('123456789@newsletter', 'FYNIXOR News')
-await sock.newsletterUpdateDescription('123456789@newsletter', 'Update terbaru dari FYNIXOR')
+await sock.newsletterUpdateName('123456789@newsletter', 'Fynixor News')
+await sock.newsletterUpdateDescription('123456789@newsletter', 'Update terbaru dari Fynixor')
 await sock.newsletterUpdatePicture('123456789@newsletter', { url: 'https://example.com/channel.jpg' })
 await sock.newsletterRemovePicture('123456789@newsletter')
 ```
@@ -158,7 +158,7 @@ const list = await sock.newsletterDirectoryList({
   limit: 20
 })
 
-const found = await sock.newsletterDirectorySearch('FYNIXOR', { limit: 20 })
+const found = await sock.newsletterDirectorySearch('Fynixor', { limit: 20 })
 const preview = await sock.newsletterDirectoryCategories({ categories: ['NEWS'], countryCode: 'ID' })
 ```
 
@@ -178,4 +178,4 @@ Derived bukan berarti rusak; artinya belum diuji ke server. Kalau salah satunya 
 > [!NOTE]
 > `newsletterSubscribers` memakai query id yang di bundle sekarang justru milik query pending-admin-invites, dan data path-nya tidak ada di respons itu. Pakai `newsletterFollowers`, yang memang dipakai WhatsApp Web sendiri. Binding lama sengaja dibiarkan, bukan diam-diam diarahkan ulang.
 
-Detail lengkapnya ada di [EXPERIMENTAL.md](https://github.com/FynixorStudio/FYNIXOR-baileys/blob/main/EXPERIMENTAL.md).
+Detail lengkapnya ada di [EXPERIMENTAL.md](https://github.com/FynixorStudio/fynixor-baileys/blob/main/EXPERIMENTAL.md).

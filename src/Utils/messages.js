@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { Boom } from '@hapi/boom';
 import { createHash, randomBytes } from 'crypto';
 import { zip } from 'fflate';
@@ -343,7 +343,7 @@ const prepareProductMessage = async (message, options) => {
 };
 
 const prepareStickerPackMessage = async (message, options) => {
-    const { cover, stickers = [], name = '📦 Sticker Pack', publisher = 'GitHub: FYNIXOR', description = '🏷️ FYNIXOR/FYNIXOR' } = message;
+    const { cover, stickers = [], name = '📦 Sticker Pack', publisher = 'GitHub: Fynixor', description = '🏷️ Fynixor/Fynixor' } = message;
     if (stickers.length > 60) {
         throw new Boom('Sticker pack exceeds the maximum limit of 60 stickers', { statusCode: 400 });
     }

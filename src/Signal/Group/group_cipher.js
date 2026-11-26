@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { decrypt, encrypt } from 'libsignal/src/crypto.js';
 import { SenderKeyMessage } from './sender-key-message.js';
 export class GroupCipher {

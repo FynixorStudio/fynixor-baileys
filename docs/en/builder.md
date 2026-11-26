@@ -12,7 +12,7 @@ import {
   MessageBuilder,
   MB,
   MESSAGE_BUILDER_VERSION
-} from 'FYNIXOR-baileys'
+} from 'fynixor-baileys'
 ```
 
 The classes are also reachable through the `MessageBuilder` namespace or its short alias `MB`:
@@ -29,15 +29,15 @@ Every builder takes the socket in its constructor and ends with `.send(jid)`. Us
 `Button` builds native-flow interactive messages — the modern button type.
 
 ```js
-import { Button } from 'FYNIXOR-baileys'
+import { Button } from 'fynixor-baileys'
 
 const message = new Button(sock)
-  .setTitle('FYNIXOR Menu')
+  .setTitle('Fynixor Menu')
   .setBody('Choose an option below.')
-  .setFooter('FYNIXOR-baileys')
+  .setFooter('fynixor-baileys')
   .addReply('Ping', 'ping')
   .addUrl('Open Website', 'https://example.com')
-  .addCopy('Copy Code', 'FYNIXOR2026')
+  .addCopy('Copy Code', 'Fynixor2026')
 
 await message.send(jid)
 ```
@@ -48,10 +48,10 @@ await message.send(jid)
 
 ```js
 const message = new Button(sock)
-  .setImage('https://example.com/FYNIXOR.jpg')
-  .setTitle('FYNIXOR')
+  .setImage('https://example.com/Fynixor.jpg')
+  .setTitle('Fynixor')
   .setBody('Interactive message with image header.')
-  .setFooter('Powered by FYNIXOR Baileys')
+  .setFooter('Powered by Fynixor Baileys')
   .addReply('Menu', 'menu')
   .addUrl('Website', 'https://example.com')
 
@@ -98,9 +98,9 @@ A single-select list is a `Button` with `addSelection`, then sections and rows:
 
 ```js
 const list = new Button(sock)
-  .setTitle('FYNIXOR Menu')
+  .setTitle('Fynixor Menu')
   .setBody('Select one menu.')
-  .setFooter('FYNIXOR Baileys')
+  .setFooter('Fynixor Baileys')
   .addSelection('Open Menu')
   .makeSection('Main Menu')
   .makeRow('', 'Profile', 'Open profile menu', 'profile')
@@ -120,14 +120,14 @@ Rows attach to the section declared above them, so call `makeSection` before the
 `ButtonV2` is the simpler classic button builder. Fewer button types, less to configure.
 
 ```js
-import { ButtonV2 } from 'FYNIXOR-baileys'
+import { ButtonV2 } from 'fynixor-baileys'
 
 const message = new ButtonV2(sock)
-  .setTitle('FYNIXOR')
+  .setTitle('Fynixor')
   .setSubtitle('WhatsApp Bot')
   .setBody('Choose an action.')
-  .setFooter('FYNIXOR Baileys')
-  .setThumbnail('https://example.com/FYNIXOR.jpg')
+  .setFooter('Fynixor Baileys')
+  .setThumbnail('https://example.com/Fynixor.jpg')
   .addButton('Menu', 'menu')
   .addButton('Ping', 'ping')
 
@@ -139,7 +139,7 @@ await message.send(jid)
 A carousel is several cards you can swipe. Build each card with `Button.toCard()`, then hand them to `Carousel`.
 
 ```js
-import { Button, Carousel } from 'FYNIXOR-baileys'
+import { Button, Carousel } from 'fynixor-baileys'
 
 const card1 = await new Button(sock)
   .setImage('https://example.com/card1.jpg')
@@ -155,7 +155,7 @@ const card2 = await new Button(sock)
 
 const carousel = new Carousel(sock)
   .setBody('Choose one of the cards below.')
-  .setFooter('FYNIXOR Carousel')
+  .setFooter('Fynixor Carousel')
   .addCard([card1, card2])
 
 await carousel.send(jid)
@@ -171,13 +171,13 @@ await carousel.send(jid)
 `AIRich` builds rich responses with mixed content blocks — text, code, tables — in one message.
 
 ```js
-import { AIRich } from 'FYNIXOR-baileys'
+import { AIRich } from 'fynixor-baileys'
 
 const rich = new AIRich(sock)
-  .setTitle('FYNIXOR AI')
+  .setTitle('Fynixor AI')
   .setFooter('Generated with AIRich')
   .addText('Hello! This is a rich response.')
-  .addCode('javascript', `console.log('Hello FYNIXOR')`)
+  .addCode('javascript', `console.log('Hello Fynixor')`)
 
 await rich.send(jid)
 ```

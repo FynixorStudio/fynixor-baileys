@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import * as constants from './constants.js';
 import { jidDecode } from './jid-utils.js';
 export const encodeBinaryNode = (node, opts = constants, buffer = [0]) => {

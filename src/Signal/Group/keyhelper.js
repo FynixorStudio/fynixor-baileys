@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import * as nodeCrypto from 'crypto';
 import { generateKeyPair } from 'libsignal/src/curve.js';
 export function generateSenderKey() {

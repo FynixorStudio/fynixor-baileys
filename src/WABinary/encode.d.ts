@@ -1,3 +1,3 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export function encodeBinaryNode(node: any, opts?: typeof constants, buffer?: number[]): any;
 import * as constants from './constants.js';

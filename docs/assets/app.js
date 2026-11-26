@@ -1,6 +1,6 @@
 (function () {
     const root = document.documentElement
-    const stored = localStorage.getItem('FYNIXOR-docs-theme')
+    const stored = localStorage.getItem('Fynixor-docs-theme')
     const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
     root.setAttribute('data-theme', stored || system)
 
@@ -9,7 +9,7 @@
         toggle.addEventListener('click', function () {
             const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'
             root.setAttribute('data-theme', next)
-            localStorage.setItem('FYNIXOR-docs-theme', next)
+            localStorage.setItem('Fynixor-docs-theme', next)
         })
     }
 

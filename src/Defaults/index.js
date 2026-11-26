@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { proto } from '../../WAProto/index.js';
 import { makeLibSignalRepository } from '../Signal/libsignal.js';
 import { Browsers } from '../Utils/browser-utils.js';
@@ -9,8 +9,8 @@ export const BIZ_BOT_SUPPORT_PAYLOAD = '{"version":1,"is_ai_message":true,"shoul
 export const DEFAULT_ORIGIN = 'https://web.whatsapp.com';
 export const CALL_VIDEO_PREFIX = 'https://call.whatsapp.com/video/';
 export const CALL_AUDIO_PREFIX = 'https://call.whatsapp.com/voice/';
-export const DONATE_URL = 'https://www.npmjs.com/package/FYNIXOR-baileys';
-export const LIBRARY_NAME = 'FYNIXOR-baileys';
+export const DONATE_URL = 'https://www.npmjs.com/package/fynixor-baileys';
+export const LIBRARY_NAME = 'fynixor-baileys';
 export const DEF_CALLBACK_PREFIX = 'CB:';
 export const DEF_TAG_PREFIX = 'TAG:';
 export const PHONE_CONNECTION_CB = 'CB:Pong';
@@ -62,7 +62,7 @@ export const DEFAULT_CONNECTION_CONFIG = {
     waWebSocketUrl: 'wss://web.whatsapp.com/ws/chat',
     connectTimeoutMs: 20000,
     keepAliveIntervalMs: 15000,
-    logger: logger.child({ class: 'FYNIXOR' }),
+    logger: logger.child({ class: 'Fynixor' }),
     emitOwnEvents: true,
     AnchorGuard: false,
     AnchorGuardConfig: {},

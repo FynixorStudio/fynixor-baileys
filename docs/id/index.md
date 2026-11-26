@@ -1,4 +1,4 @@
-# FYNIXOR Baileys
+# Fynixor Baileys
 
 Library WhatsApp Multi-Device untuk Node.js. Bicara langsung ke protokol WhatsApp Web lewat WebSocket — tanpa browser, tanpa Selenium, tanpa headless Chrome.
 
@@ -24,7 +24,7 @@ Fork ini mengikuti bundle WhatsApp Web dari dekat: skema protobuf, revisi klien,
 ## Pemasangan
 
 ```bash
-npm install FYNIXOR-baileys
+npm install github:FynixorStudio/fynixor-baileys
 ```
 
 Butuh Node.js 22 atau lebih baru. Paket ini ESM-first, jadi pakai `import`, bukan `require()`.
@@ -32,7 +32,7 @@ Butuh Node.js 22 atau lebih baru. Paket ini ESM-first, jadi pakai `import`, buka
 ## Versi terpendek yang sudah jalan
 
 ```js
-import makeWASocket, { useMultiFileAuthState } from 'FYNIXOR-baileys'
+import makeWASocket, { useMultiFileAuthState } from 'fynixor-baileys'
 
 const { state, saveCreds } = await useMultiFileAuthState('./session')
 const sock = makeWASocket({ auth: state })
@@ -50,10 +50,10 @@ Itu menyambung, menampilkan QR di terminal, dan membalas semua pesan. [Mulai cep
 
 ## Catatan soal tingkat verifikasi
 
-Sebagian library ini direkonstruksi dengan membaca bundle WhatsApp Web, bukan dari implementasi yang sudah ada. Bagian itu didokumentasikan apa adanya di [EXPERIMENTAL.md](https://github.com/FynixorStudio/FYNIXOR-baileys/blob/main/EXPERIMENTAL.md), yang menandai tiap fitur sebagai **Live** (sudah dijalankan ke server WhatsApp), **Offline** (diverifikasi lokal, belum pernah dikirim), atau **Derived** (bentuknya diambil dari bundle, belum pernah dijalankan).
+Sebagian library ini direkonstruksi dengan membaca bundle WhatsApp Web, bukan dari implementasi yang sudah ada. Bagian itu didokumentasikan apa adanya di [EXPERIMENTAL.md](https://github.com/FynixorStudio/fynixor-baileys/blob/main/EXPERIMENTAL.md), yang menandai tiap fitur sebagai **Live** (sudah dijalankan ke server WhatsApp), **Offline** (diverifikasi lokal, belum pernah dikirim), atau **Derived** (bentuknya diambil dari bundle, belum pernah dijalankan).
 
 Baca file itu dulu sebelum merilis apa pun yang bergantung pada API channel yang baru.
 
 ## Lisensi dan kredit
 
-Ini fork yang dipelihara aktif. Pemberitahuan upstream disimpan di `LICENSE` dan `NOTICE.md`, dan daftar kreditnya ada di README repositori.
+Ini fork yang dipelihara aktif. Pemberitahuan upstream disimpan di `LICENSE`, dan daftar kreditnya ada di README repositori.

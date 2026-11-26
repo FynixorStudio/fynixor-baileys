@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import * as vm from 'node:vm';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
@@ -244,7 +244,7 @@ export class WasmEngine {
             ...config,
             storageDir: config.storageDir
                 ? (path.isAbsolute(config.storageDir) ? config.storageDir : path.resolve(process.cwd(), config.storageDir))
-                : path.join(tmpdir(), "FYNIXOR-voip"),
+                : path.join(tmpdir(), "Fynixor-voip"),
             wasmPath,
             resourcesPath: basePath,
             enableLogs: config.enableLogs ?? true,

@@ -13,7 +13,7 @@ sock.ev.on('creds.update', saveCreds)
 Satu folder, satu berkas per kunci. Sederhana, tanpa dependensi, dan pilihan yang tepat untuk satu bot di satu mesin.
 
 ```js
-import { useMultiFileAuthState } from 'FYNIXOR-baileys'
+import { useMultiFileAuthState } from 'fynixor-baileys'
 
 const { state, saveCreds } = await useMultiFileAuthState('./session')
 ```
@@ -25,7 +25,7 @@ Ia menulis banyak berkas kecil — akun yang sibuk menghasilkan ribuan berkas pr
 Semuanya dalam satu berkas JSON. Lebih mudah dibackup atau dipindah antar host, tapi melambat begitu kumpulan kuncinya membesar karena seluruh berkas ditulis ulang setiap ada perubahan.
 
 ```js
-import { useSingleFileAuthState } from 'FYNIXOR-baileys'
+import { useSingleFileAuthState } from 'fynixor-baileys'
 
 const { state, saveCreds } = await useSingleFileAuthState('./session.json')
 ```
@@ -39,7 +39,7 @@ npm i better-sqlite3
 ```
 
 ```js
-import { useSqliteAuthState } from 'FYNIXOR-baileys'
+import { useSqliteAuthState } from 'fynixor-baileys'
 
 const { state, saveCreds } = await useSqliteAuthState({ dbPath: './session.db' })
 ```
@@ -72,7 +72,7 @@ import {
   useMySQLAuthState,
   useMongoAuthState,
   useRedisAuthState
-} from 'FYNIXOR-baileys'
+} from 'fynixor-baileys'
 
 const pg = await usePostgresAuthState({
   connectionString: 'postgres://user:pass@localhost:5432/bot'
@@ -119,12 +119,12 @@ Ganti namanya dengan `table`, `collectionName`, atau `prefix`. Backend SQL menul
 Untuk bot yang state-nya sudah ada di NekoDB, supaya sesinya ikut bersama data yang lain.
 
 ```js
-import { useNekoDBAuth } from 'FYNIXOR-baileys'
+import { useNekoDBAuth } from 'fynixor-baileys'
 
 const { state, saveCreds } = await useNekoDBAuth(db)
 ```
 
-Argumen pertama harus instance NekoDB yang sudah tersambung; koleksinya default ke `baileys_FYNIXOR_auth`. Beri argumen kedua untuk menyimpan beberapa sesi dalam satu database:
+Argumen pertama harus instance NekoDB yang sudah tersambung; koleksinya default ke `baileys_fynixor_auth`. Beri argumen kedua untuk menyimpan beberapa sesi dalam satu database:
 
 ```js
 const { state, saveCreds } = await useNekoDBAuth(db, 'my_sessions')
@@ -135,7 +135,7 @@ const { state, saveCreds } = await useNekoDBAuth(db, 'my_sessions')
 Setiap backend membaca kunci dari disk atau database pada tiap dekripsi. Membungkus penyimpanan kunci dengan cache menghilangkan perjalanan itu:
 
 ```js
-import makeWASocket, { makeCacheableSignalKeyStore, useMultiFileAuthState } from 'FYNIXOR-baileys'
+import makeWASocket, { makeCacheableSignalKeyStore, useMultiFileAuthState } from 'fynixor-baileys'
 import pino from 'pino'
 
 const logger = pino({ level: 'silent' })
@@ -157,7 +157,7 @@ Layak dipakai di backend apa pun, dan hampir wajib di yang berbasis berkas untuk
 Auth state menyimpan kunci, bukan percakapan. Untuk chat, kontak, dan riwayat pesan, pasang penyimpanan in-memory:
 
 ```js
-import { makeInMemoryStore } from 'FYNIXOR-baileys'
+import { makeInMemoryStore } from 'fynixor-baileys'
 
 const store = makeInMemoryStore({ logger })
 store.readFromFile('./store.json')

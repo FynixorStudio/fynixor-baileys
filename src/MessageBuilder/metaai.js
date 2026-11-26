@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { AIRich } from './index.js'
 import { AddonActionType } from './extras.js'
 import { generateWAMessageFromContent } from '../Utils/messages.js'

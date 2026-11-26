@@ -1,6 +1,6 @@
 # Contoh
 
-Program lengkap, bukan potongan. Semuanya bisa langsung dijalankan setelah `FYNIXOR-baileys` terpasang dan `"type": "module"` diset.
+Program lengkap, bukan potongan. Semuanya bisa langsung dijalankan setelah `fynixor-baileys` terpasang dan `"type": "module"` diset.
 
 ## Bot perintah
 
@@ -10,7 +10,7 @@ Menyambung ulang saat putus, mengabaikan sinkronisasi riwayat, dan merutekan per
 import makeWASocket, {
   useMultiFileAuthState,
   DisconnectReason
-} from 'FYNIXOR-baileys'
+} from 'fynixor-baileys'
 import pino from 'pino'
 
 const PREFIX = '.'
@@ -98,7 +98,7 @@ Tiga detail yang layak ditiru:
 Untuk server headless yang merepotkan kalau harus scan QR.
 
 ```js
-import makeWASocket, { useMultiFileAuthState } from 'FYNIXOR-baileys'
+import makeWASocket, { useMultiFileAuthState } from 'fynixor-baileys'
 import pino from 'pino'
 
 const PHONE = '6281234567890'
@@ -127,16 +127,16 @@ Masukkan kodenya di HP lewat **Perangkat tertaut → Tautkan dengan nomor telepo
 ## Menu interaktif
 
 ```js
-import { Button } from 'FYNIXOR-baileys'
+import { Button } from 'fynixor-baileys'
 
 async function sendMenu(sock, jid) {
   const menu = new Button(sock)
-    .setTitle('FYNIXOR')
+    .setTitle('Fynixor')
     .setBody('Mau melakukan apa?')
-    .setFooter('FYNIXOR Baileys')
+    .setFooter('Fynixor Baileys')
     .addReply('Ping', 'menu_ping')
     .addReply('Tentang', 'menu_about')
-    .addUrl('Dokumentasi', 'https://github.com/FynixorStudio/FYNIXOR-baileys')
+    .addUrl('Dokumentasi', 'https://github.com/FynixorStudio/fynixor-baileys')
 
   await menu.send(jid)
 }
@@ -163,7 +163,7 @@ sock.ev.on('messages.upsert', async ({ messages, type }) => {
   }
 
   if (selected.includes('menu_about')) {
-    await sock.sendMessage(jid, { text: 'FYNIXOR Baileys 💜' })
+    await sock.sendMessage(jid, { text: 'Fynixor Baileys 💜' })
   }
 })
 ```
@@ -173,7 +173,7 @@ Balasan native-flow datang sebagai `paramsJson`, yaitu string JSON, bukan id pol
 ## Memposting ke channel
 
 ```js
-import makeWASocket, { useMultiFileAuthState } from 'FYNIXOR-baileys'
+import makeWASocket, { useMultiFileAuthState } from 'fynixor-baileys'
 
 const CHANNEL = '123456789@newsletter'
 
@@ -195,7 +195,7 @@ sock.ev.on('connection.update', async ({ connection }) => {
 
   console.log('capabilities:', capabilities)
 
-  await sock.sendMessage(CHANNEL, { text: 'Update dari FYNIXOR 💜' })
+  await sock.sendMessage(CHANNEL, { text: 'Update dari Fynixor 💜' })
 })
 ```
 
@@ -206,7 +206,7 @@ Mengecek capabilities dulu setimpal dengan satu panggilan tambahan. Beberapa fit
 `downloadContentFromMessage` menerima node medianya langsung — bukan seluruh pesan — beserta tipenya, dan mengembalikan stream:
 
 ```js
-import { downloadContentFromMessage } from 'FYNIXOR-baileys'
+import { downloadContentFromMessage } from 'fynixor-baileys'
 import { writeFile } from 'node:fs/promises'
 
 async function toBuffer(stream) {

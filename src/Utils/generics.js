@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { Boom } from '@hapi/boom';
 import { createHash, randomBytes, randomFillSync } from 'crypto';
 import { proto } from '../../WAProto/index.js';
@@ -173,7 +173,7 @@ export function bindWaitForEvent(ev, event) {
 export const bindWaitForConnectionUpdate = (ev) => bindWaitForEvent(ev, 'connection.update');
 
 export const fetchLatestBaileysVersion = async (options = {}) => {
-    const URL = 'https://raw.githubusercontent.com/FYNIXOR-baileys/main/src/Defaults/index.js';
+    const URL = 'https://raw.githubusercontent.com/FynixorStudio/fynixor-baileys/main/src/Defaults/index.js';
     try {
         const response = await fetch(URL, {
             dispatcher: options.dispatcher,

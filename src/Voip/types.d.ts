@@ -1,3 +1,3 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export declare const CallState: Readonly<Record<string, number>>;
 export default CallState;

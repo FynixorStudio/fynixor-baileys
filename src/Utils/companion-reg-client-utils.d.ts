@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export const CompanionWebClientType: any;
 export function getCompanionWebClientType([os, browserName]: [any, any]): any;
 export function getCompanionPlatformId(browser: any): any;

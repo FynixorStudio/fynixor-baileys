@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 
 const S_WHATSAPP_NET = "@s.whatsapp.net";
 const TC_TOKEN_REQUEST_TIMEOUT_MS = 15000;
@@ -13,7 +13,7 @@ const loadBaileys = async () => {
         _baileysModule = await import("../index.js");
         return _baileysModule;
     } catch {
-        throw new Error("Could not import internal FYNIXOR Baileys module.");
+        throw new Error("Could not import internal Fynixor Baileys module.");
     }
 };
 

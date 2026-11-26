@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 /** generates all the keys required to encrypt/decrypt & sign a media message */
 export function getMediaKeys(buffer: any, mediaType: any, info?: string): Promise<{
     iv: any;

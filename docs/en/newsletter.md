@@ -8,7 +8,7 @@ That distinction matters: most of the moderation and analytics methods below tak
 
 ```js
 const newsletter = await sock.newsletterCreate(
-  'FYNIXOR Updates',
+  'Fynixor Updates',
   'Official update channel'
 )
 
@@ -16,8 +16,8 @@ console.log(newsletter)
 ```
 
 ```js
-await sock.newsletterUpdateName('123456789@newsletter', 'FYNIXOR News')
-await sock.newsletterUpdateDescription('123456789@newsletter', 'Fresh updates from FYNIXOR')
+await sock.newsletterUpdateName('123456789@newsletter', 'Fynixor News')
+await sock.newsletterUpdateDescription('123456789@newsletter', 'Fresh updates from Fynixor')
 await sock.newsletterUpdatePicture('123456789@newsletter', { url: 'https://example.com/channel.jpg' })
 await sock.newsletterRemovePicture('123456789@newsletter')
 ```
@@ -158,7 +158,7 @@ const list = await sock.newsletterDirectoryList({
   limit: 20
 })
 
-const found = await sock.newsletterDirectorySearch('FYNIXOR', { limit: 20 })
+const found = await sock.newsletterDirectorySearch('Fynixor', { limit: 20 })
 const preview = await sock.newsletterDirectoryCategories({ categories: ['NEWS'], countryCode: 'ID' })
 ```
 
@@ -178,4 +178,4 @@ Derived does not mean broken; it means untested against a server. When one answe
 > [!NOTE]
 > `newsletterSubscribers` uses a query id that in the current bundle belongs to the pending-admin-invites query, and its data path does not exist in that response. Use `newsletterFollowers`, which is what WhatsApp Web itself uses. The old binding was left in place rather than silently repointed.
 
-Full detail is in [EXPERIMENTAL.md](https://github.com/FynixorStudio/FYNIXOR-baileys/blob/main/EXPERIMENTAL.md).
+Full detail is in [EXPERIMENTAL.md](https://github.com/FynixorStudio/fynixor-baileys/blob/main/EXPERIMENTAL.md).

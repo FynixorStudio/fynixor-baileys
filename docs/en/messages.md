@@ -67,7 +67,7 @@ console.log('participantAlt:', key.participantAlt)
 Normalise with the built-in helpers rather than string surgery:
 
 ```js
-import { jidDecode, jidEncode, jidNormalizedUser } from 'FYNIXOR-baileys'
+import { jidDecode, jidEncode, jidNormalizedUser } from 'fynixor-baileys'
 
 const normalized = jidNormalizedUser(jid)
 const decoded = jidDecode(jid)
@@ -82,7 +82,7 @@ const decoded = jidDecode(jid)
 
 ```js
 await sock.sendMessage(jid, {
-  text: 'Hello from FYNIXOR 💜'
+  text: 'Hello from Fynixor 💜'
 })
 ```
 
@@ -91,7 +91,7 @@ await sock.sendMessage(jid, {
 ```js
 await sock.sendMessage(jid, {
   image: { url: 'https://example.com/image.jpg' },
-  caption: 'FYNIXOR Image'
+  caption: 'Fynixor Image'
 })
 ```
 
@@ -102,7 +102,7 @@ Media accepts `{ url }` for a remote file or a local path, and also a `Buffer` a
 ```js
 await sock.sendMessage(jid, {
   video: { url: 'https://example.com/video.mp4' },
-  caption: 'FYNIXOR Video'
+  caption: 'Fynixor Video'
 })
 ```
 
@@ -165,7 +165,7 @@ await sock.sendMessage(jid, {
 String options and image options can be mixed. Plain strings still send a normal text poll.
 
 > [!NOTE]
-> Photo polls are verified **Offline** — the proto is confirmed locally but has not been run against WhatsApp's servers. See [EXPERIMENTAL.md](https://github.com/FynixorStudio/FYNIXOR-baileys/blob/main/EXPERIMENTAL.md).
+> Photo polls are verified **Offline** — the proto is confirmed locally but has not been run against WhatsApp's servers. See [EXPERIMENTAL.md](https://github.com/FynixorStudio/fynixor-baileys/blob/main/EXPERIMENTAL.md).
 
 ## Replying and quoting
 
@@ -181,14 +181,14 @@ await sock.sendMessage(jid, { text: 'pong' }, { quoted: message })
 
 ```js
 await sock.sendMessage(jid, {
-  text: 'FYNIXOR Baileys',
+  text: 'Fynixor Baileys',
   contextInfo: {
     externalAdReply: {
-      title: 'FYNIXOR Baileys',
+      title: 'Fynixor Baileys',
       body: 'Modern WhatsApp Multi-Device library',
       mediaType: 1,
-      thumbnailUrl: 'https://example.com/FYNIXOR.jpg',
-      sourceUrl: 'https://www.npmjs.com/package/FYNIXOR-baileys',
+      thumbnailUrl: 'https://example.com/Fynixor.jpg',
+      sourceUrl: 'https://www.npmjs.com/package/fynixor-baileys',
       renderLargerThumbnail: true,
       showAdAttribution: false
     }

@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export function downloadHistory(msg: any, options: any): Promise<proto.HistorySync>;
 export function processHistoryMessage(item: any, logger: any): {
     chats: any[];

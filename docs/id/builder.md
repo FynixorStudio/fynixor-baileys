@@ -12,7 +12,7 @@ import {
   MessageBuilder,
   MB,
   MESSAGE_BUILDER_VERSION
-} from 'FYNIXOR-baileys'
+} from 'fynixor-baileys'
 ```
 
 Kelas-kelasnya juga bisa diakses lewat namespace `MessageBuilder` atau alias pendeknya `MB`:
@@ -29,15 +29,15 @@ Semua builder menerima socket di constructor dan diakhiri `.send(jid)`. Pakai `.
 `Button` membangun pesan interaktif native-flow — tipe tombol yang modern.
 
 ```js
-import { Button } from 'FYNIXOR-baileys'
+import { Button } from 'fynixor-baileys'
 
 const message = new Button(sock)
-  .setTitle('FYNIXOR Menu')
+  .setTitle('Fynixor Menu')
   .setBody('Pilih salah satu di bawah.')
-  .setFooter('FYNIXOR-baileys')
+  .setFooter('fynixor-baileys')
   .addReply('Ping', 'ping')
   .addUrl('Buka Website', 'https://example.com')
-  .addCopy('Salin Kode', 'FYNIXOR2026')
+  .addCopy('Salin Kode', 'Fynixor2026')
 
 await message.send(jid)
 ```
@@ -48,10 +48,10 @@ await message.send(jid)
 
 ```js
 const message = new Button(sock)
-  .setImage('https://example.com/FYNIXOR.jpg')
-  .setTitle('FYNIXOR')
+  .setImage('https://example.com/Fynixor.jpg')
+  .setTitle('Fynixor')
   .setBody('Pesan interaktif dengan header gambar.')
-  .setFooter('Powered by FYNIXOR Baileys')
+  .setFooter('Powered by Fynixor Baileys')
   .addReply('Menu', 'menu')
   .addUrl('Website', 'https://example.com')
 
@@ -98,9 +98,9 @@ List pilihan tunggal adalah `Button` dengan `addSelection`, lalu section dan row
 
 ```js
 const list = new Button(sock)
-  .setTitle('FYNIXOR Menu')
+  .setTitle('Fynixor Menu')
   .setBody('Pilih satu menu.')
-  .setFooter('FYNIXOR Baileys')
+  .setFooter('Fynixor Baileys')
   .addSelection('Buka Menu')
   .makeSection('Menu Utama')
   .makeRow('', 'Profil', 'Buka menu profil', 'profile')
@@ -120,14 +120,14 @@ Row menempel ke section yang dideklarasikan di atasnya, jadi panggil `makeSectio
 `ButtonV2` adalah builder tombol klasik yang lebih sederhana. Jenis tombolnya lebih sedikit, pengaturannya lebih ringkas.
 
 ```js
-import { ButtonV2 } from 'FYNIXOR-baileys'
+import { ButtonV2 } from 'fynixor-baileys'
 
 const message = new ButtonV2(sock)
-  .setTitle('FYNIXOR')
+  .setTitle('Fynixor')
   .setSubtitle('WhatsApp Bot')
   .setBody('Pilih tindakan.')
-  .setFooter('FYNIXOR Baileys')
-  .setThumbnail('https://example.com/FYNIXOR.jpg')
+  .setFooter('Fynixor Baileys')
+  .setThumbnail('https://example.com/Fynixor.jpg')
   .addButton('Menu', 'menu')
   .addButton('Ping', 'ping')
 
@@ -139,7 +139,7 @@ await message.send(jid)
 Carousel adalah beberapa kartu yang bisa digeser. Bangun tiap kartu dengan `Button.toCard()`, lalu serahkan ke `Carousel`.
 
 ```js
-import { Button, Carousel } from 'FYNIXOR-baileys'
+import { Button, Carousel } from 'fynixor-baileys'
 
 const card1 = await new Button(sock)
   .setImage('https://example.com/card1.jpg')
@@ -155,7 +155,7 @@ const card2 = await new Button(sock)
 
 const carousel = new Carousel(sock)
   .setBody('Pilih salah satu kartu di bawah.')
-  .setFooter('FYNIXOR Carousel')
+  .setFooter('Fynixor Carousel')
   .addCard([card1, card2])
 
 await carousel.send(jid)
@@ -171,13 +171,13 @@ await carousel.send(jid)
 `AIRich` membangun respons kaya dengan blok konten campuran — teks, kode, tabel — dalam satu pesan.
 
 ```js
-import { AIRich } from 'FYNIXOR-baileys'
+import { AIRich } from 'fynixor-baileys'
 
 const rich = new AIRich(sock)
-  .setTitle('FYNIXOR AI')
+  .setTitle('Fynixor AI')
   .setFooter('Dibuat dengan AIRich')
   .addText('Halo! Ini respons kaya.')
-  .addCode('javascript', `console.log('Hello FYNIXOR')`)
+  .addCode('javascript', `console.log('Hello Fynixor')`)
 
 await rich.send(jid)
 ```

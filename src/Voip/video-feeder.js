@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { spawn } from 'node:child_process';
 const PREBUFFER_FRAMES = 3;
 const MAX_QUEUED_FRAMES = 90;

@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { loadOptionalModule, makeAuthStateFromStore } from './auth-store.js';
 const quoteIdentifier = (name) => {
     if (!/^[A-Za-z_][A-Za-z0-9_]*$/.test(name)) {

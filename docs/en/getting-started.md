@@ -13,7 +13,7 @@ node -v
 ## Install
 
 ```bash
-npm install FYNIXOR-baileys
+npm install github:FynixorStudio/fynixor-baileys
 ```
 
 The package is ESM-first, so your `package.json` needs `"type": "module"`:
@@ -22,7 +22,7 @@ The package is ESM-first, so your `package.json` needs `"type": "module"`:
 {
   "type": "module",
   "dependencies": {
-    "FYNIXOR-baileys": "latest"
+    "fynixor-baileys": "github:FynixorStudio/fynixor-baileys"
   }
 }
 ```
@@ -30,7 +30,7 @@ The package is ESM-first, so your `package.json` needs `"type": "module"`:
 ## Import
 
 ```js
-import makeWASocket from 'FYNIXOR-baileys'
+import makeWASocket from 'fynixor-baileys'
 ```
 
 Everything else comes from the same entry point:
@@ -45,7 +45,7 @@ import makeWASocket, {
   AIRich,
   MessageBuilder,
   MB
-} from 'FYNIXOR-baileys'
+} from 'fynixor-baileys'
 ```
 
 > [!NOTE]
@@ -59,7 +59,7 @@ The important part is not the socket — it is reconnecting when WhatsApp drops 
 import makeWASocket, {
   useMultiFileAuthState,
   DisconnectReason
-} from 'FYNIXOR-baileys'
+} from 'fynixor-baileys'
 import pino from 'pino'
 
 async function startSock() {
@@ -121,7 +121,7 @@ Use the international format without `+`, spaces, or symbols.
 ```js
 const code = await sock.requestPairingCode(
   '6281234567890',
-  'FYNIXOR01'
+  'Fynixor01'
 )
 
 console.log(code)

@@ -8,7 +8,7 @@
  * and scalable architecture for modern bot development.
  *
  * Runtime:
- * - Baileys: FYNIXOR-baileys
+ * - Baileys: fynixor-baileys
  *
  * Created by Nixel
  * Contributors: ~ Ahmad tumbuh kembang

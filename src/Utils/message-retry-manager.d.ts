@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export const RetryReason: any;
 export class MessageRetryManager {
     constructor(logger: any, maxMsgRetryCount?: number);

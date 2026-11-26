@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 import { TTLCache } from './ttl-cache.js';
 import { Boom } from '@hapi/boom';
 import { AsyncLocalStorage } from 'async_hooks';

@@ -1,4 +1,4 @@
-/* FYNIXOR Baileys maintained distribution. Upstream notices and license are preserved in LICENSE and NOTICE.md. */
+/* Fynixor Baileys maintained distribution. Upstream notices and license are preserved in LICENSE. */
 export const CREDS_KEY: string;
 export function encodeAuthValue(value: any): string;
 export function decodeAuthValue(type: string, raw: any): any;
