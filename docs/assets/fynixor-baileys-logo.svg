@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="logo-title logo-desc">
-  <title id="logo-title">Logo Fynixor Baileys</title>
-  <desc id="logo-desc">Mark persegi bulat berwarna ungu dengan huruf F, outline sticker, dan gelombang audio.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">fynixor-baileys logo</title>
+  <desc id="desc">Geometric F mark inside a rounded dark square with a subtle animated orbit.</desc>
   <defs>
-    <linearGradient id="logo-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#111827"/>
-      <stop offset="1" stop-color="#4c1d95"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a30"/><stop offset="1" stop-color="#071b25"/>
     </linearGradient>
-    <linearGradient id="logo-accent" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#25d366"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7af0c9"/><stop offset=".55" stop-color="#54bfff"/><stop offset="1" stop-color="#a18cff"/>
     </linearGradient>
   </defs>
-  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#logo-bg)"/>
-  <rect x="8" y="8" width="240" height="240" rx="56" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="3"/>
-  <path d="M56 60h96a24 24 0 0 1 24 24v60a24 24 0 0 1-24 24h-38l-26 22v-22h-32a24 24 0 0 1-24-24V84a24 24 0 0 1 24-24z" fill="#ffffff" fill-opacity="0.06" stroke="url(#logo-accent)" stroke-width="4"/>
-  <path d="M92 88h58v16h-42v22h36v16h-36v34H92z" fill="#ffffff"/>
-  <g fill="none" stroke="url(#logo-accent)" stroke-width="8" stroke-linecap="round">
-    <path d="M182 106v36"/>
-    <path d="M200 94v60"/>
-  </g>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)" stroke="#34536c" stroke-width="3"/>
+  <circle cx="128" cy="128" r="82" fill="none" stroke="#4dbbd0" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="128" cy="128" r="92" fill="none" stroke="url(#mark)" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 13">
+    <animateTransform attributeName="transform" type="rotate" from="0 128 128" to="360 128 128" dur="32s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M78 180V76h112M78 126h82" fill="none" stroke="url(#mark)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="180" r="10" fill="#72e9c8"/>
+  <circle cx="180" cy="180" r="18" fill="none" stroke="#72e9c8" stroke-opacity=".35" stroke-width="2">
+    <animate attributeName="r" values="14;22;14" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;.12;.65" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
 </svg>
