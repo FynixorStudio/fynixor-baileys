@@ -6,16 +6,16 @@
 
 <p align="center">
   <a href="https://github.com/FynixorStudio/fynixor-baileys">
-    <img src="./docs/assets/fynixor-baileys-logo.svg" width="100" alt="Fynixor logo">
+    <img src="./docs/assets/fynixor-baileys-logo.svg" width="100" alt="Logo fynixor-baileys">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;pause=1000&amp;color=8B9CF6&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=WhatsApp+Multi-Device+for+Node.js;Audio+Sticker+Support;Built+by+FynixorStudio" alt="Animated introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=18&amp;pause=1000&amp;color=8B9CF6&amp;center=true&amp;vCenter=true&amp;width=650&lines=WhatsApp+Multi-Device+for+Node.js;Audio+Sticker+Support;Built+by+FynixorStudio" alt="Animasi pembuka">
 </p>
 
 <p align="center">
-  <strong>A maintained Baileys distribution with audio sticker support.</strong>
+  <strong>Distribusi Baileys dengan dukungan audio sticker.</strong>
 </p>
 
 <p align="center">
@@ -26,14 +26,14 @@
 </p>
 
 <p align="center">
-  <a href="./docs/id/index.md">≡ƒç«≡ƒç⌐ Dokumentasi</a> ΓÇó
-  <a href="./docs/en/index.md">≡ƒç¼≡ƒçº English</a> ΓÇó
-  <a href="./EXPERIMENTAL.md">Experimental Features</a>
+  <a href="./docs/id/index.md">🇮🇩 Dokumentasi</a> •
+  <a href="./docs/en/index.md">🇬🇧 English</a> •
+  <a href="./EXPERIMENTAL.md">Fitur Eksperimental</a>
 </p>
 
 ---
 
-## ≡ƒôû Tentang Proyek
+## 📖 Tentang Proyek
 
 **fynixor-baileys** adalah distribusi Baileys untuk Node.js (ESM) yang digunakan untuk membangun bot WhatsApp multi-device, dengan dukungan pengiriman audio sticker melalui `sendStAudioMessage`.
 
@@ -42,37 +42,37 @@ Proyek ini dikembangkan dan dipelihara oleh **FynixorStudio** sebagai fork denga
 > [!NOTE]
 > Paket ini belum tersedia di npm registry. Instalasi dilakukan langsung melalui GitHub.
 
-## Γ£¿ Features
+## ✨ Fitur
 
-- ≡ƒñû **WhatsApp Multi-device** ΓÇö Membangun bot WhatsApp dengan dukungan multi-device.
-- ≡ƒöè **Audio Sticker** ΓÇö Mengirim sticker animasi dengan suara melalui `sendStAudioMessage`.
-- ≡ƒÄ¿ **Interactive Messages** ΓÇö Mendukung Button, ButtonV2, Carousel, AIRich, dan Toolkit.
-- ≡ƒöÉ **Local Crypto Bridge** ΓÇö Menggunakan `fynixor-bridge` untuk kebutuhan kripto dan app-state.
-- ≡ƒôª **ESM Distribution** ΓÇö Menggunakan modul JavaScript modern.
-- ≡ƒº⌐ **TypeScript Definitions** ΓÇö Menyediakan definisi tipe bawaan.
-- ≡ƒº¬ **Experimental Features** ΓÇö Status fitur eksperimental dijelaskan secara transparan.
+- 🤖 **WhatsApp Multi-device** — Membangun bot WhatsApp dengan dukungan multi-device.
+- 🔊 **Audio Sticker** — Mengirim sticker animasi dengan suara melalui `sendStAudioMessage`.
+- 🎨 **Interactive Messages** — Mendukung Button, ButtonV2, Carousel, AIRich, dan Toolkit.
+- 🔐 **Local Crypto Bridge** — Menggunakan `fynixor-bridge` untuk kebutuhan kripto dan app-state.
+- 📦 **ESM Distribution** — Menggunakan modul JavaScript modern.
+- 🧩 **TypeScript Definitions** — Menyediakan definisi tipe bawaan.
+- 🧪 **Experimental Features** — Status fitur eksperimental dijelaskan secara transparan.
 
-## ≡ƒ¢á∩╕Å Tech Stack
+## 🛠️ Teknologi
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,js,git,github" alt="Technology stack">
+  <img src="https://skillicons.dev/icons?i=nodejs,js,git,github" alt="Teknologi yang dipakai">
 </p>
 
-| Component | Description |
+| Komponen | Deskripsi |
 |---|---|
 | Node.js | Runtime |
 | JavaScript | Implementasi library |
-| ESM | Module system |
-| TypeScript definitions | Type declarations |
+| ESM | Sistem modul |
+| TypeScript definitions | Deklarasi tipe |
 | protobufjs | Protobuf |
-| fynixor-bridge | Local crypto and app-state bridge |
+| fynixor-bridge | Bridge kripto dan app-state lokal |
 
-## ≡ƒôï Requirements
+## 📋 Persyaratan
 
-| Requirement | Version |
+| Persyaratan | Versi |
 |---|---|
 | Node.js | >= 20.0.0 |
-| Module system | ESM |
+| Sistem modul | ESM |
 | Package manager | npm |
 
 Untuk fitur konversi audio sticker, diperlukan dependency tambahan:
@@ -83,9 +83,9 @@ Untuk fitur konversi audio sticker, diperlukan dependency tambahan:
 
 Dependency media tersebut bersifat opsional dan tidak dipasang secara otomatis.
 
-## ≡ƒôÑ Installation
+## 📥 Instalasi
 
-### GitHub Installation
+### Instalasi dari GitHub
 
 Jalankan perintah berikut dari project Node.js kamu:
 
@@ -93,7 +93,7 @@ Jalankan perintah berikut dari project Node.js kamu:
 npm install github:FynixorStudio/fynixor-baileys
 ```
 
-### Optional Media Dependencies
+### Dependency Media Opsional
 
 Untuk menggunakan fitur konversi media audio sticker:
 
@@ -103,7 +103,7 @@ npm install sharp fluent-ffmpeg ffmpeg-static
 
 `ffmpeg-static` merupakan salah satu cara menyediakan binary FFmpeg. Kamu juga bisa menggunakan FFmpeg yang sudah terpasang di sistem.
 
-### Install From Source
+### Instalasi dari Source
 
 ```bash
 git clone https://github.com/FynixorStudio/fynixor-baileys.git
@@ -116,7 +116,7 @@ npm install
 > [!IMPORTANT]
 > Pastikan project konsumen menggunakan ESM melalui `"type": "module"` atau ekstensi `.mjs`.
 
-## ≡ƒÜÇ Quick Start
+## 🚀 Mulai Cepat
 
 Berikut contoh dasar untuk menghubungkan bot ke WhatsApp.
 
@@ -158,7 +158,7 @@ sock.ev.on('connection.update', ({ connection, lastDisconnect, qr }) => {
 })
 ```
 
-### Send a Text Message
+### Kirim Pesan Teks
 
 ```js
 await sock.sendMessage('628123456789@s.whatsapp.net', {
@@ -166,10 +166,10 @@ await sock.sendMessage('628123456789@s.whatsapp.net', {
 })
 ```
 
-## ≡ƒöè Audio Sticker
+## 🔊 Audio Sticker
 
 <details>
-<summary><strong>What is Audio Sticker?</strong></summary>
+<summary><strong>Apa itu audio sticker?</strong></summary>
 
 Audio sticker merupakan pesan sticker animasi yang dikirim bersama audio sebagai `audioStickerMessage`.
 
@@ -177,13 +177,13 @@ Fitur ini menggunakan kombinasi media visual dan audio yang diproses sebelum dik
 
 </details>
 
-### Processing Flow
+### Alur Pemrosesan
 
 <p align="center">
-  <img src="./docs/assets/audio-sticker-flow.svg" alt="Audio sticker processing flow" width="100%">
+  <img src="./docs/assets/audio-sticker-flow.svg" alt="Alur pemrosesan audio sticker" width="100%">
 </p>
 
-### Usage
+### Penggunaan
 
 ```js
 import { readFile } from 'node:fs/promises'
@@ -199,24 +199,24 @@ await sock.sendStAudioMessage(jid, {
 })
 ```
 
-### Supported Content
+### Konten yang Didukung
 
-| Property | Description |
+| Properti | Keterangan |
 |---|---|
 | `sticker` | Sticker visual |
-| `image` | Image source |
-| `video` | Video source |
-| `audio` | Audio buffer |
-| `audioUrl` | Audio URL |
-| `stickerOptions` | Sticker configuration |
-| `audioOptions` | Audio configuration |
+| `image` | Sumber gambar |
+| `video` | Sumber video |
+| `audio` | Buffer audio |
+| `audioUrl` | URL audio |
+| `stickerOptions` | Konfigurasi sticker |
+| `audioOptions` | Konfigurasi audio |
 
-**Validation rules:**
+**Aturan validasi:**
 
 1. Harus menyediakan tepat satu dari `sticker`, `image`, atau `video`.
 2. Harus menyediakan `audio` atau `audioUrl`.
 3. `stickerOptions.mimetype` hanya mendukung `image/webp` atau `application/was`.
-4. Video dikonversi menjadi animated WebP berukuran 512├ù512 menggunakan FFmpeg.
+4. Video dikonversi menjadi animated WebP berukuran 512×512 menggunakan FFmpeg.
 5. Image dikonversi menjadi WebP menggunakan `sharp` atau `@napi-rs/image`.
 6. Audio yang bukan Ogg/Opus atau MP4/M4A dikonversi menjadi Ogg/Opus 64k.
 7. Audio dikirim dengan `ptt: false`, bukan sebagai voice note.
@@ -224,89 +224,89 @@ await sock.sendStAudioMessage(jid, {
 > [!WARNING]
 > Library tidak mengatur FPS maupun memotong durasi video. Jika membutuhkan durasi dan FPS tertentu, proses file sumber terlebih dahulu menggunakan FFmpeg.
 
-### Public Helper
+### Helper Publik
 
 ```js
 import { prepareAudioStickerMessage } from 'fynixor-baileys'
 ```
 
-## ≡ƒº⌐ Main Exports
+## 🧩 Export Utama
 
-| Export | Type | Description |
+| Export | Tipe | Keterangan |
 |---|---|---|
-| `makeWASocket` | Function | Main socket |
-| `useMultiFileAuthState` | Function | Multi-file authentication |
-| `useSingleFileAuthState` | Function | Single-file authentication |
-| `fetchLatestBaileysVersion` | Function | Latest version information |
-| `DisconnectReason` | Object | Disconnect constants |
-| `downloadMediaMessage` | Function | Media downloader |
-| `proto` | Object | WhatsApp protobuf |
-| `MessageBuilder` | Object | Interactive message builder |
-| `Button` | Function/Class | Button builder |
-| `ButtonV2` | Function/Class | Button V2 builder |
-| `Carousel` | Function/Class | Carousel builder |
-| `AIRich` | Function/Class | AIRich builder |
-| `Toolkit` | Function/Class | Toolkit builder |
-| `prepareAudioStickerMessage` | Function | Audio sticker helper |
-| `makeInMemoryStore` | Function | In-memory store |
-| `jidNormalizedUser` | Function | JID normalization |
+| `makeWASocket` | Fungsi | Socket utama |
+| `useMultiFileAuthState` | Fungsi | Autentikasi multi-file |
+| `useSingleFileAuthState` | Fungsi | Autentikasi single-file |
+| `fetchLatestBaileysVersion` | Fungsi | Informasi versi terbaru |
+| `DisconnectReason` | Objek | Konstanta disconnect |
+| `downloadMediaMessage` | Fungsi | Pengunduh media |
+| `proto` | Objek | Protobuf WhatsApp |
+| `MessageBuilder` | Objek | Builder pesan interaktif |
+| `Button` | Fungsi/Kelas | Builder tombol |
+| `ButtonV2` | Fungsi/Kelas | Builder tombol V2 |
+| `Carousel` | Fungsi/Kelas | Builder carousel |
+| `AIRich` | Fungsi/Kelas | Builder AIRich |
+| `Toolkit` | Fungsi/Kelas | Builder Toolkit |
+| `prepareAudioStickerMessage` | Fungsi | Helper audio sticker |
+| `makeInMemoryStore` | Fungsi | Store dalam memori |
+| `jidNormalizedUser` | Fungsi | Normalisasi JID |
 
-### Important Socket Methods
+### Method Socket Penting
 
-| Method / Event | Description |
+| Method / Event | Keterangan |
 |---|---|
-| `sock.sendStAudioMessage()` | Send audio sticker |
-| `sock.ev.on('creds.update', ...)` | Credential update event |
-| `sock.ev.on('connection.update', ...)` | Connection update event |
+| `sock.sendStAudioMessage()` | Kirim audio sticker |
+| `sock.ev.on('creds.update', ...)` | Event pembaruan kredensial |
+| `sock.ev.on('connection.update', ...)` | Event pembaruan koneksi |
 
-## ≡ƒôé Repository Structure
+## 📂 Struktur Repositori
 
 ```text
 fynixor-baileys/
-Γö£ΓöÇΓöÇ src/
-Γöé   Γö£ΓöÇΓöÇ Socket/
-Γöé   Γö£ΓöÇΓöÇ Utils/
-Γöé   Γö£ΓöÇΓöÇ Types/
-Γöé   Γö£ΓöÇΓöÇ Store/
-Γöé   Γö£ΓöÇΓöÇ Defaults/
-Γöé   Γö£ΓöÇΓöÇ WABinary/
-Γöé   Γö£ΓöÇΓöÇ WAM/
-Γöé   Γö£ΓöÇΓöÇ WAUSync/
-Γöé   Γö£ΓöÇΓöÇ MessageBuilder/
-Γöé   Γö£ΓöÇΓöÇ Voip/
-Γöé   Γö£ΓöÇΓöÇ Signal/
-Γöé   Γö£ΓöÇΓöÇ index.js
-Γöé   ΓööΓöÇΓöÇ index.d.ts
-Γö£ΓöÇΓöÇ WAProto/
-Γö£ΓöÇΓöÇ vendor/
-Γöé   ΓööΓöÇΓöÇ fynixor-bridge/
-Γö£ΓöÇΓöÇ docs/
-Γöé   Γö£ΓöÇΓöÇ id/
-Γöé   Γö£ΓöÇΓöÇ en/
-Γöé   ΓööΓöÇΓöÇ assets/
-Γö£ΓöÇΓöÇ script/
-Γö£ΓöÇΓöÇ test/
-Γö£ΓöÇΓöÇ .github/
-Γö£ΓöÇΓöÇ engine-requirements.js
-Γö£ΓöÇΓöÇ EXPERIMENTAL.md
-Γö£ΓöÇΓöÇ LICENSE
-Γö£ΓöÇΓöÇ package.json
-ΓööΓöÇΓöÇ README.md
+├── src/
+│   ├── Socket/
+│   ├── Utils/
+│   ├── Types/
+│   ├── Store/
+│   ├── Defaults/
+│   ├── WABinary/
+│   ├── WAM/
+│   ├── WAUSync/
+│   ├── MessageBuilder/
+│   ├── Voip/
+│   ├── Signal/
+│   ├── index.js
+│   └── index.d.ts
+├── WAProto/
+├── vendor/
+│   └── fynixor-bridge/
+├── docs/
+│   ├── id/
+│   ├── en/
+│   └── assets/
+├── script/
+├── test/
+├── .github/
+├── engine-requirements.js
+├── EXPERIMENTAL.md
+├── LICENSE
+├── package.json
+└── README.md
 ```
 
-### Core Directories
+### Direktori Utama
 
-- `Socket/` ΓÇö Implementasi socket dan pengiriman pesan.
-- `Utils/` ΓÇö Helper, authentication, media, crypto, dan audio sticker.
-- `Types/` ΓÇö Definisi tipe socket, message, dan state.
-- `Store/` ΓÇö In-memory store.
-- `MessageBuilder/` ΓÇö Builder pesan interaktif.
-- `WABinary/`, `WAM/`, `WAUSync/` ΓÇö Binary encoding, MEX, dan USync.
-- `Signal/`, `Voip/` ΓÇö Signal cryptography dan voice/call.
-- `WAProto/` ΓÇö Definisi protobuf WhatsApp.
-- `vendor/fynixor-bridge/` ΓÇö Bridge lokal.
+- `Socket/` — Implementasi socket dan pengiriman pesan.
+- `Utils/` — Helper, authentication, media, crypto, dan audio sticker.
+- `Types/` — Definisi tipe socket, message, dan state.
+- `Store/` — In-memory store.
+- `MessageBuilder/` — Builder pesan interaktif.
+- `WABinary/`, `WAM/`, `WAUSync/` — Binary encoding, MEX, dan USync.
+- `Signal/`, `Voip/` — Signal cryptography dan voice/call.
+- `WAProto/` — Definisi protobuf WhatsApp.
+- `vendor/fynixor-bridge/` — Bridge lokal.
 
-## ≡ƒº¬ Testing
+## 🧪 Pengujian
 
 Jalankan test menggunakan:
 
@@ -322,42 +322,42 @@ node --test "test/*.test.js"
 
 Untuk menguji jalur pemrosesan media, instal dependency opsional terlebih dahulu.
 
-## ≡ƒº¼ Experimental Features
+## 🧬 Fitur Eksperimental
 
 Tidak semua fitur hasil rekonstruksi memiliki tingkat verifikasi yang sama.
 
 Status fitur dijelaskan dalam [`EXPERIMENTAL.md`](./EXPERIMENTAL.md).
 
-| Status | Meaning |
+| Status | Arti |
 |---|---|
-| ≡ƒƒó Live | Pernah dijalankan ke server WhatsApp |
-| ≡ƒƒí Offline | Diverifikasi secara lokal |
-| ≡ƒö╡ Derived | Struktur diambil dari bundle, belum dijalankan |
+| 🟢 Live | Pernah dijalankan ke server WhatsApp |
+| 🟡 Offline | Diverifikasi secara lokal |
+| 🔵 Derived | Struktur diambil dari bundle, belum dijalankan |
 
-## ≡ƒôÜ Documentation
+## 📚 Dokumentasi
 
 <p align="center">
 
-| Language | Documentation |
+| Bahasa | Dokumentasi |
 |---|---|
-| ≡ƒç«≡ƒç⌐ Indonesia | [Read Documentation](./docs/id/index.md) |
-| ≡ƒç¼≡ƒçº English | [Read Documentation](./docs/en/index.md) |
+| 🇮🇩 Indonesia | [Baca Dokumentasi](./docs/id/index.md) |
+| 🇬🇧 English | [Baca Dokumentasi](./docs/en/index.md) |
 
 </p>
 
-Additional guides:
+Panduan tambahan:
 
-- [Getting Started ΓÇö Indonesia](./docs/id/getting-started.md)
-- [Getting Started ΓÇö English](./docs/en/getting-started.md)
+- [Getting Started — Indonesia](./docs/id/getting-started.md)
+- [Getting Started — English](./docs/en/getting-started.md)
 - [Experimental Features](./EXPERIMENTAL.md)
 
-## ΓÜû∩╕Å License
+## ⚖️ Lisensi
 
-Distributed under the **MIT License**.
+Didistribusikan di bawah **lisensi MIT**.
 
-See [LICENSE](./LICENSE) for the full license text.
+Lihat [LICENSE](./LICENSE) untuk teks lisensi lengkap.
 
-Upstream attribution is retained:
+Atribusi upstream tetap dipertahankan:
 
 `Copyright (c) 2025 Rajeh Taher/WhiskeySockets`
 
@@ -366,11 +366,11 @@ Upstream attribution is retained:
 <p align="center">
   <strong>fynixor-baileys</strong>
   <br>
-  Developed and maintained by FynixorStudio
+  Dikembangkan dan dipelihara oleh FynixorStudio
   <br><br>
-  <a href="https://github.com/FynixorStudio/fynixor-baileys">GitHub Repository</a>
+  <a href="https://github.com/FynixorStudio/fynixor-baileys">Repositori GitHub</a>
 </p>
 
 <p align="center">
-  <sub>This project is not affiliated with, sponsored, or officially endorsed by WhatsApp.</sub>
+  <sub>Proyek ini tidak berafiliasi dengan, disponsori, atau disetujui secara resmi oleh WhatsApp.</sub>
 </p>
